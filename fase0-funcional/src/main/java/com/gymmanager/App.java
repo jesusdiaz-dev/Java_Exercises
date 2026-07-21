@@ -59,34 +59,34 @@ public class App {
             new Turno(4, clases.get(0), socios.get(2), LocalDateTime.of(2026,7,16,8,0))
         );
 
-        // Ejercicio01_FilterMap.ejecutar(socios);
+        Ejercicio01_FilterMap.ejecutar(socios);
 
-        // Ejercicio02_GroupingBy.ejecutar(turnos);
+        Ejercicio02_GroupingBy.ejecutar(turnos);
 
-        // Ejercicio03_GroupingByCouting.ejecutar(turnos);
+        Ejercicio03_GroupingByCouting.ejecutar(turnos);
         
-        // int id = 1111;
-        // Ejercicio04_Optional.ejecutar(socios, id);
+        int id = 1111;
+        Ejercicio04_Optional.ejecutar(socios, id);
         
-        // Ejercicio05_Sorted_Comparator.ejecutar(turnos);
+        Ejercicio05_Sorted_Comparator.ejecutar(turnos);
 
-        // Ejercicio06_Collectors_toMap.ejecutar(socios);
+        Ejercicio06_Collectors_toMap.ejecutar(socios);
 
-        // Ejercicio07_map_toSet.ejecutar(clases);
+        Ejercicio07_map_toSet.ejecutar(clases);
 
-        // Ejercicio08_PartitioningBy.ejecutar(socios);
+        Ejercicio08_PartitioningBy.ejecutar(socios);
         
-        // Ejercicio09_Reduce.ejecutar(turnos);
+        Ejercicio09_Reduce.ejecutar(turnos);
 
-        // Ejercicio10_FlatMap.ejecutar(profesores, clases);
+        Ejercicio10_FlatMap.ejecutar(profesores, clases);
 
-        // Ejercicio11_MethodReferences.ejecutar(socios, turnos, clases);
+        Ejercicio11_MethodReferences.ejecutar(socios, turnos, clases);
         
-        // Ejercicio12_OptionalEncadenado.ejecutar(); 
+        Ejercicio12_OptionalEncadenado.ejecutar(); 
         
-        // Ejercicio13_RecordsDTO.ejecutar(socios); 
+        Ejercicio13_RecordsDTO.ejecutar(socios); 
 
-        // Ejercicio14_Joining.ejecutar(turnos);
+        Ejercicio14_Joining.ejecutar(turnos);
 
         // EXTRAS que voy agregando a medida que voy encontrando cositas
 
