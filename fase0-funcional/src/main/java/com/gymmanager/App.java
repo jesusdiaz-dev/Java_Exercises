@@ -20,6 +20,8 @@ import com.gymmanager.ejercicios.Ejercicio09_Reduce;
 import com.gymmanager.ejercicios.Ejercicio10_FlatMap;
 import com.gymmanager.ejercicios.Ejercicio11_MethodReferences;
 import com.gymmanager.ejercicios.Ejercicio12_OptionalEncadenado;
+import com.gymmanager.ejercicios.Ejercicio13_RecordsDTO;
+import com.gymmanager.ejercicios.Ejercicio14_Joining;
 import com.gymmanager.ejercicios.Extra_1_ComparingSocios;
 import com.gymmanager.models.Clase;
 import com.gymmanager.models.Profesor;
@@ -76,11 +78,16 @@ public class App {
         
         // Ejercicio09_Reduce.ejecutar(turnos);
 
-        Ejercicio10_FlatMap.ejecutar(profesores, clases);
+        // Ejercicio10_FlatMap.ejecutar(profesores, clases);
 
-        Ejercicio11_MethodReferences.ejecutar(socios, turnos, clases);
+        // Ejercicio11_MethodReferences.ejecutar(socios, turnos, clases);
         
-        Ejercicio12_OptionalEncadenado.ejecutar(socios.get(0)); 
+        // Ejercicio12_OptionalEncadenado.ejecutar(); 
+        
+        // Ejercicio13_RecordsDTO.ejecutar(socios); 
+
+        // Ejercicio14_Joining.ejecutar(turnos);
+
         // EXTRAS que voy agregando a medida que voy encontrando cositas
 
         // Extra_1_ComparingSocios.ejecutar(socios);

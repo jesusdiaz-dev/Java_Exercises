@@ -27,4 +27,13 @@ public class Ejercicio03_GroupingByCouting {
 
 
     }
+
+    public static Map<String , Long> getCantidadTurnosPorClase (List<Turno> turnos ){
+       Map<String , Long> cantTurnosPorClase = turnos
+                                            .stream()
+                                            .collect(Collectors.groupingBy(
+                                                turno -> turno.clase().nombre(), 
+                                                Collectors.counting() ));
+       return cantTurnosPorClase;                          
+    }
 }
